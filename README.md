@@ -20,16 +20,17 @@ Raw datasets usually contain multiple quality issues:
 
 ## How to use this script
 1. Install dependencies
-```bash
 
+```bash
 pip install -r requirements.txt
+```
 
 2. Put your raw CSV file, rename it as `raw_data.csv`
 3. Modify configuration parameters at the top of `data_cleaning_v1.py` according to your dataset columns
 4. Run the script
 ```bash
-
 python data_cleaning.py
+```
 
 5. Get cleaned output file: `cleaned_data.csv`
 
