@@ -29,7 +29,7 @@ pip install -r requirements.txt
 3. Modify configuration parameters at the top of `data_cleaning_v1.py` according to your dataset columns
 4. Run the script
 ```bash
-python data_cleaning.py
+python data_cleaning_v1.py
 ```
 
 5. Get cleaned output file: `cleaned_data.csv`
