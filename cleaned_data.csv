@@ -1,0 +1,7 @@
+name,age,salary,city,email,register_date,score
+Alice,25.0,5000.0,New York,alice@email.com,2023-01-01,88
+Bob,29.0,6500.0,London,bob@email.com,,92
+Charlie,35.0,6850.0,Unknown,charlie@email,2023-03-01,100
+David,40.25,8000.0,Beijing,david@email.com,,77
+Eve,29.0,7200.0,Shanghai,eve@email.com,2023-05-10,85
+Frank,29.0,9000.0,Shenzhen,unknown,2023-06-01,90
